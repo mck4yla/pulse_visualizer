@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Color Pulse Visualizer</title>
+
+  <style>
+    body { margin: 0; overflow: hidden; background: black; }
+
+    #ui {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 10;
+      display: flex;
+      gap: 8px;
+    }
+
+    button {
+      padding: 6px 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<div id="ui">
+  <input type="file" id="audioFile" accept="audio/*" />
+  <button id="playBtn" disabled>Play</button>
+  <button id="pauseBtn" disabled>Pause</button>
+</div>
+
+<!-- MAIN ENTRY -->
+<script type="module" src="./js/main.js"></script>
+
+</body>
+</html>
